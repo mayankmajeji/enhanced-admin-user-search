@@ -8,28 +8,24 @@ Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-This plugin extends the default WordPress admin user search functionality in the search query.
+Find users in the WordPress admin by first or last name, not only by username or email.
 
 == Description ==
 
-= Easily Enhance Your WordPress Admin User Search =
+The search box on the WordPress Users screen doesn't look at first or last names. Search for "Kumar" and a user registered as "priya92" won't show up, even if their last name is Kumar.
 
-WordPress Enhanced Admin User Search plugin extends the default WordPress admin user search functionality, providing administrators with more comprehensive search options.
+Enhanced Admin User Search makes the same search box match:
 
-With this plugin, you can search for users not only by their username and email address but also by their first name, last name, display name, and user ID.
+* First name
+* Last name
+* Display name
+* User ID
 
-= Features of WP Enhanced Admin User Search =
+as well as the usernames and email addresses WordPress already searches.
 
-Enhanced Search: Search for users by first name, last name, display name, and user ID in addition to username and email address.
-Improved Filtering: Easily locate users with more refined search queries, making user management tasks more efficient.
-Saves Time: Spend less time searching for users and more time managing your WordPress site with the enhanced search capabilities.
-Compatible: Works seamlessly with the WordPress admin interface, integrating seamlessly with the existing user search functionality.
-Useful for Multi-Author Sites: Ideal for sites with multiple authors, making it easier to find specific users among a large pool of contributors. Keywords: multi-author, contributor, authors.
-Perfect for Membership Sites: Simplify user management on membership sites by quickly locating members based on various criteria. Keywords: membership, subscribers.
-Great for Learning Management Systems (LMS): Streamline user administration on LMS platforms by searching for users by their names or IDs. Keywords: LMS, e-learning, education.
-Beneficial for Sites with a Large number of Registered Users: Enhance the user search experience on sites with a large number of registered users, improving overall site management. Keywords: high-volume, registered users.
+There are no settings. Activate the plugin and search on the Users screen as you always do.
 
-Enhanced Admin User Search is a must-have tool for WordPress site administrators who need more flexibility and efficiency when managing users on their site. Upgrade your user search experience today with Enhanced Admin User Search!
+It helps most on sites with many accounts: membership sites, online courses and LMS sites, stores and multi-author blogs, where you often know a person's name but not their username.
 
 = Credits =
 
@@ -55,28 +51,17 @@ That's it! You've successfully installed and activated the WP Enhanced Admin Use
 
 == Frequently Asked Questions ==
 
-= How to use WP Enhanced Admin User Search on my WordPress website? =
+= How do I use it? =
 
-Once the plugin is activated, navigate to the Users page in the WordPress admin dashboard. You'll notice that the user search box now includes additional fields for first name, last name, display name, and user ID. Enter your search query in any of these fields to find users matching the criteria.
+Activate the plugin, go to Users in your WordPress admin and type a first name, last name, display name or user ID into the search box. Nothing else changes on the screen.
 
-= Is the plugin compatible with other plugins/themes? =
+= Does it work with other plugins and themes? =
 
-Yes, the WP Enhanced Admin User Search plugin is designed to be compatible with most WordPress plugins and themes. However, if you encounter any compatibility issues, please reach out to our support page.
+It only changes the user search on the admin Users screen, so it should work alongside most plugins and themes. If you find a conflict, please post in the plugin's support forum on WordPress.org.
 
-= Can I search for users based on custom user meta fields? =
+= Can it search custom user fields? =
 
-Currently, the plugin supports searching for users based on first name, last name, display name, and user ID. Support for searching based on custom user meta fields may be added in a future update.
-
-== Notes ==
-
-WP Enhanced Admin User Search is the easiest way to enhance admin user search on your WordPress website by simply activating the plugin, especially for multi-author sites, membership sites, and LMS sites where users are registered in bulk.
-
-I've implemented these simple tricks on all of our websites and wanted to share them with everyone, especially bloggers, beginners, and non-technical users.
-
-I hope you find the WP Enhanced Admin User Search Plugin useful.
-
-Thank you
-Mayank Majeji
+Not yet. It searches first name, last name, display name and user ID, on top of what WordPress already searches.
 
 == Changelog ==
 
