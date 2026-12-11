@@ -33,19 +33,15 @@ Enhanced Admin User Search is a must-have tool for WordPress site administrators
 
 = Credits =
 
-This plugin is created by <a href="https://mayankmajeji.com/" rel="friend" title="Mayank Majeji">Mayank Majeji</a>.
+Built and maintained by <a href="https://mayankmajeji.com/" rel="friend" title="Mayank Majeji">Mayank Majeji</a>, co-founder of <a href="https://pluginauditor.com/" rel="friend">Plugin Auditor</a> and <a href="https://unmaskwp.com/" rel="friend">UnmaskWP</a>.
 
-= What's Next =
+= More free plugins by the author =
 
-If you find this plugin useful to enhance the admin user search of your WordPress website, then please leave a good rating. Your feedback will motivate us for good work. 
+* <a href="https://wordpress.org/plugins/ultimate-auditor/">Ultimate Auditor</a>: check the plugins on your site for security and quality issues, from your WordPress admin.
+* <a href="https://wordpress.org/plugins/smart-captcha-alternative-with-cloudflare-turnstile/">Smart CAPTCHA Alternative with Cloudflare Turnstile</a>: stop form spam with Cloudflare Turnstile.
+* <a href="https://wordpress.org/plugins/menupilot/">MenuPilot</a>: import and export menus, with a preview first.
 
-To learn more about WordPress, SEO and Blogging, you can also visit <a href="http://unmaskwp.com/" rel="friend" title="UnmaskWP">UnmaskWP</a> for tutorials and guides on topics like:
-
-* <a href="https://unmaskwp.com/snippets/" rel="friend" title="WordPress Code Snippets Library">WordPress Code Snippets Library</a>
-* <a href="https://unmaskwp.com/how-to-start-an-online-store/" rel="friend" title="[2024] How to Start an Online Store? (Step by Step)">[2024] How to Start an Online Store? (Step by Step)</a>
-* <a href="https://unmaskwp.com/connect-domain-name-to-web-hosting-service/" rel="friend" title="How to Connect Domain Name with Web Hosting Service? (Step-by-step)">How to Connect Domain Name with Web Hosting Service? (Step-by-step)</a>
-
-...and many more <a href="https://unmaskwp.com/blog/" rel="friend" title="WordPress Tutorials">WordPress tutorials</a>.
+If this plugin helps you, a rating on WordPress.org helps others find it.
 
 == Installation ==
 
